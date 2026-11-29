@@ -1,0 +1,16 @@
+OrderID,OrderDate,Region,Category,Sales
+2025-7001,2025-01-01,North,Furniture,450.0
+2025-7002,2025-02-02,South,Technology,537.35
+2025-7003,2025-03-03,East,Office Supplies,624.7
+2025-7004,2025-04-04,West,Furniture,712.05
+2025-7005,2025-05-05,Central,Technology,799.4
+2025-7006,2025-06-06,North,Office Supplies,886.75
+2025-7007,2025-07-07,South,Furniture,974.1
+2025-7008,2025-08-08,East,Technology,1061.45
+2025-7009,2025-09-09,West,Office Supplies,1148.8
+2025-7010,2025-10-10,Central,Furniture,1236.15
+2025-7011,2025-11-11,North,Technology,1323.5
+2025-7012,2025-12-12,South,Office Supplies,1410.85
+2025-7013,2025-01-13,East,Furniture,1498.2
+2025-7014,2025-02-14,West,Technology,1585.55
+2025-7015,2025-03-15,Central,Office Supplies,1672.9

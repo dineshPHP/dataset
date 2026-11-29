@@ -1,0 +1,16 @@
+OrderID,OrderDate,Region,Category,Sales
+2026-7001,2026-01-01,North,Furniture,480.0
+2026-7002,2026-02-02,South,Technology,567.35
+2026-7003,2026-03-03,East,Office Supplies,654.7
+2026-7004,2026-04-04,West,Furniture,742.05
+2026-7005,2026-05-05,Central,Technology,829.4
+2026-7006,2026-06-06,North,Office Supplies,916.75
+2026-7007,2026-07-07,South,Furniture,1004.1
+2026-7008,2026-08-08,East,Technology,1091.45
+2026-7009,2026-09-09,West,Office Supplies,1178.8
+2026-7010,2026-10-10,Central,Furniture,1266.15
+2026-7011,2026-11-11,North,Technology,1353.5
+2026-7012,2026-12-12,South,Office Supplies,1440.85
+2026-7013,2026-01-13,East,Furniture,1528.2
+2026-7014,2026-02-14,West,Technology,1615.55
+2026-7015,2026-03-15,Central,Office Supplies,1702.9

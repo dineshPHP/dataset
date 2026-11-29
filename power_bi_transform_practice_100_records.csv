@@ -1,0 +1,101 @@
+﻿Order_ID,Order_Date,Customer_Name,Customer_Email,City,Salesperson,Product,Category,Quantity,Unit_Price,Discount,Sales_Amount,Payment_Status
+ORD-0001,2025-11-24,Customer 014,customer70@example.com,Mumbai,Priya,Mouse,Accessories,1.0,5999.0,0.0,5099.15,Pending
+ORD-0002,2025-01-17,Customer 072,customer26@example.com,Mumbai,Karan,Laptop,Electronics,2.0,2499.0,0.15,4748.1,Completed
+ORD-0003,2025-08-18,Customer 020,customer28@example.com, JAIPUR ,Rahul,Printer,Electronics,1.0,1299.0,0.1,1299.0,Cancelled
+ORD-0004,2025-02-17,Customer 006,,Bengaluru,Karan,Webcam,Electronics,2.0,12999.0,0.0,22098.3,Cancelled
+ORD-0005,2025-02-10,Customer 038,customer11@example.com,Chandigarh,Aman,Printer,Electronics,6.0,2499.0,0.05,14994.0,Pending
+ORD-0006,2025-07-14,Customer 027,customer35@example.com,Delhi,Rahul,printer,Electronics,8.0,12999.0,0.0,98792.4,Cancelled
+ORD-0007,2025-10-01,Customer 042,customer8@example.com,Jaipur,Rahul,Monitor,Electronics,Five,62999.0,0.05,188997.0,Pending
+ORD-0008,2025-06-11,Customer 028,customer64@example.com,Mumbai,Karan,Webcam,,5.0,799.0,0.15,3395.75,Cancelled
+ORD-0009,2025-03-15,Customer 075,customer52@example.com,Pune,Simran,Printer,Electronics,3.0,2499.0,0.1,7122.15,Returned
+ORD-0010,2025-03-12,Customer 055,customer9@example.com, CHANDIGARH ,Priya,USB Hub,Accessories,2.0,499.0,0.15,848.3,Pending
+ORD-0011,2025-11-02,Customer 044,customer15@example.com,Chandigarh,Simran,USB Hub,Accessories,5.0,499.0,0.1,2120.75,Cancelled
+ORD-0012,2025-03-22,Customer 039,customer65@example.com,Delhi, Karan  ,USB Hub,Accessories,1.0,5999.0,0.05,5699.05,Completed
+ORD-0013,2025-07-11,Customer 047,customer40@example.com,Amritsar,Aman,Keyboard,Electornics,1.0,12999.0,0.05,12999.0,Completed
+ORD-0014,2025-05-04,Customer 017,customer61@example.com,Chandigarh,Karan,Mouse,Accessories,2.0,62999.0,0.05,113398.2,Pending
+ORD-0015,2025-09-28,Customer 057,customer67@example.com,,Neha,Webcam,Electronics,4.0,2499.0,0.15,9996.0,Cancelled
+ORD-0016,2025-05-07,Customer 029,customer1@example.com,Ludhiana,Karan,Monitor,Electronics,2.0,12999.0,0.0,25998.0,Pending
+ORD-0017,31/13/2025,Customer 036,customer63@example.com,Chandigarh,Karan,Mouse,Accessories,1.0,12999.0,0.05,12349.05,Pending
+ORD-0018,2025-10-20,Customer 013,customer56@example.com,Jaipur,Priya,USB Hub,Accessories,4.0,62999.0,0.1,214196.6,Completed
+ORD-0019,2025-07-30,Customer 014,customer32@example.com, LUDHIANA ,Neha,USB Hub,Accessories,1.0,799.0,0.05,759.05,Cancelled
+ORD-0020,2025-10-02,Customer 032,customer10@example.com,Delhi,Rahul,USB Hub,Accessories,3.0,45999.0,0.15,137997.0,Returned
+ORD-0021,2025-01-26,Customer 062,customer28@example.com,Delhi,Neha,Laptop,Electronics,-3,2499.0,0.15,4998.0,Returned
+ORD-0022,2025-03-26,Customer 055,customer72@example.com,Pune,Neha,Webcam,Electronics,1.0,45999.0,0.15,43699.05,Cancelled
+ORD-0023,2025-04-08,Customer 008,customer7@example.com,Ludhiana,Simran,printer,Electronics,4.0,499.0,0.15,1896.2,Cancelled
+ORD-0024,2025-01-30,Customer 052,customer16@example.com,Chandigarh,Simran,Mouse,Accessories,3.0,799.0,0.05,2397.0,Pending
+ORD-0025,2025-11-14,Customer 031,customer24.example.com,Pune,Priya,Mouse,Accessories,7.0,12999.0,0.15,86443.35,Cancelled
+ORD-0026,2025-11-27,Customer 073,customer13@example.com,Chandigarh,,Printer,Electronics,8.0,12999.0,0.0,98792.4,Returned
+ORD-0027,2025-09-17,Customer 037,customer21@example.com,Chandigarh,Priya,Printer,Electronics,3.0,12999.0,0.15,35097.3,Cancelled
+ORD-0028,2025-11-10,Customer 014,customer71@example.com, DELHI ,Rahul,Laptop,Electronics,5.0,799.0,0.05,3595.5,Completed
+ORD-0029,2025-05-25,Customer 033,customer7@example.com,Pune,Karan,Monitor,Electronics,6.0,2499.0,0.0,12744.9,Returned
+ORD-0030,2025-05-22,Customer 021,customer57@example.com,Delhi,Simran,Laptop,Electronics,3 units,12999.0,0.15,12999.0,Cancelled
+ORD-0031,2025-02-27,Customer 056,customer17@example.com,Bengaluru,Karan,Mouse,Accessories,3.0,499.0,0.0,1347.3,Pending
+ORD-0032,2025-07-06,Customer 046,customer72@example.com,Mumbai,Simran,Laptop,Electronics,6.0,2499.0,0.15,14244.3,Completed
+ORD-0033,2025-05-02,Customer 053,customer32@example.com,Ludhiana,Priya,Keyboard,Accessories,3.0,45999.0,,131097.15,Cancelled
+ORD-0034,2025-02-25,Customer 045,customer40@example.com,Mumbai,Priya,Webcam,Electronics,1.0,62999.0,0.05,59849.05,Returned
+ORD-0035,2025-01-13,Customer 045,customer66@example.com,Pune,Aman,Monitor,accessories ,7.0,12999.0,0.15,81893.7,Cancelled
+ORD-0036,2025-01-15,Customer 056,customer45@example.com,Pune,Aman,Mouse,Accessories,5.0,1299.0,0.1,5520.75,Completed
+ORD-0037,2025-11-07,Customer 001,customer67@example.com,Pune,Aman,Mouse,Accessories,7.0,2499.0,0.05,15743.7,Returned
+ORD-0038,2025-08-09,Customer 065,customer40@example.com,Chandigarh,Simran,Mouse,Accessories,6.0,,0.15,70194.6,Cancelled
+ORD-0039,2025-07-26,Customer 023,customer73@example.com,Jaipur,Simran,Printer,Electronics,3.0,2499.0,0.1,6372.45,Returned
+ORD-0040,2025-10-08,Customer 060,customer57@example.com,Mumbai,Neha,laptop,Electronics,5.0,5999.0,0.15,28495.25,Cancelled
+ORD-0041,2025-09-19,Customer 012,customer31@example.com,Pune,Karan,USB Hub,Accessories,3.0,799.0,0.1,2277.15,Cancelled
+ORD-0042,not a date,Customer 059,customer54@example.com,Mumbai,Neha,Keyboard,Accessories,1.0,499.0,0.05,424.15,Completed
+ORD-0043,2025-09-11,Customer 029,customer23@example.com,Ludhiana,Aman,Webcam,Electronics,4.0,1299.0,0.15,5196.0,Returned
+ORD-0044,2025-10-13,Customer 057,customer65@example.com,Delhi,Neha,Monitor,Electronics,2.0,62999.0,0.15,107098.3,Cancelled
+ORD-0045,2025-03-23,Customer 067,customer63@example.com, MUMBAI ,Simran,USB Hub,Accessories,8.0,5999.0,0.05,43192.8,Cancelled
+ORD-0046,2025-08-14,Customer 070,customer11@example.com,Pune,Rahul,Mouse,Accessories,5.0,2499.0,0.05,11870.25,Cancelled
+ORD-0047,2025-04-29,Customer 043,customer70@example.com,Chandigarh,Neha,Webcam,Electronics,3.0,-499,0.15,6372.45,Returned
+ORD-0048,2025-02-01,Customer 062,customer1@example.com,Ludhiana,Karan,Monitor,Electronics,7.0,45999.0,0.1,289793.7,Returned
+ORD-0049,2025-07-19,Customer 063,customer4@example.com,Mumbai, Rahul  ,Webcam,Electronics,4.0,62999.0,0.15,226796.4,Returned
+ORD-0050,2025-07-27,Customer 011,customer55@example.com,Ludhiana,Neha,Keyboard,Accessories,8.0,1299.0,0.05,8833.2,Completed
+ORD-0051,2025-04-04,Customer 042,  CUSTOMER50@EXAMPLE.COM ,Bengaluru,Priya,Laptop,Electronics,5.0,45999.0,0.15,206995.5,Returned
+ORD-0052,2025-08-04,Customer 045,customer29@example.com,Ludhiana,Simran,Printer,Electronics,2.0,62999.0,0.0,125998.0,Completed
+ORD-0053,2025-01-16,Customer 061,customer15@example.com,Delhi,Priya,Monitor,Electronics,4.0,"₹1,299",0.05,1696.6,Pending
+ORD-0054,2025-05-12,Customer 075,customer4@example.com,Delhi,Rahul,Headphones,Accessories,3.0,799.0,0.1,2037.45,Completed
+ORD-0055,2025-07-23,Customer 016,customer73@example.com,Chandigarh,Simran,Monitor,Electronics,2.0,2499.0,0.0,4498.2,Cancelled
+ORD-0056,2025-09-30,Customer 063,customer14@example.com,Bengaluru,Aman,Webcam,Electronics,6.0,799.0,0.15,4314.6,Returned
+ORD-0057,2025-11-22,Customer 069,customer62@example.com,Delhi,Simran,USB Hub,Accessories,,45999.0,0.15,117297.45,Cancelled
+ORD-0058,2025-10-31,Customer 032,customer60@example.com,Chandigarh,Rahul,Printer,Electronics,6.0,2499.0,0.15,13494.6,Returned
+ORD-0059,2025-01-15,Customer 034,customer44@example.com,Amritsar,Priya,USB Hub,Accessories,6.0,1299.0,0.1,7014.6,Cancelled
+ORD-0060,2025-10-12,Customer 063,customer72@example.com,Mumbai,Simran,Laptop,Electronics,4.0,799.0,0.05,2716.6,complete
+ORD-0061,2025-11-27,Customer 052,customer32@example.com,Chandigarh,Rahul,USB Hub,Accessories,8.0,499.0,0.1,3592.8,Pending
+ORD-0062,2025-08-31,Customer 035,customer40@example.com, BENGALURU ,Simran,Headphones,Accessories,7.0,12999.0,0.1,86443.35,Returned
+ORD-0063,2025-03-03,Customer 062,customer36@example.com,Delhi,Priya,Monitor,Electronics,6.0,799.0,0.1,4794.0,Pending
+ORD-0064,2025-04-10,Customer 069,customer17@example.com,Delhi,Rahul,Printer,Electronics,4.0,12999.0,0.1,51996.0,Completed
+ORD-0065,2025-01-28,Customer 061,customer62@example.com,Chandigarh,Aman,Printer,Electronics,3.0,N/A,0.15,170097.3,Cancelled
+ORD-0066,2025-04-05,Customer 063,customer10@example.com,Chandigarh,Aman,Laptop,Electronics,5.0,62999.0,0.0,299245.25,Returned
+ORD-0067,2025-03-18,Customer 029,customer67@example.com,Chandigarh,Karan,Printer,Electronics,2.0,2499.0,0.15,4248.3,Returned
+ORD-0068,2025-08-15,Customer 027,customer28@example.com,Ludhiana,Karan,Printer,Electronics,7.0,5999.0,0.1,41993.0,Completed
+ORD-0069,2025-03-22,Customer 058,customer61@example.com,Delhi,Aman,Monitor,Electronics,3.0,799.0,0.1,2397.0,
+ORD-0070,2025-04-29,Customer 034,customer26@example.com,Chandigarh,Simran,Printer,Electronics,5.0,62999.0,0.15,314995.0,Pending
+ORD-0071,2025-10-06,Customer 022,customer40@example.com,Delhi,Aman,Monitor,Electronics,3.0,5999.0,1.5,15297.45,Completed
+ORD-0072,2025-03-05,Customer 057,customer11@example.com,Pune,Karan,USB Hub,Accessories,5.0,45999.0,0.0,195495.75,Returned
+ORD-0073,2025-06-15,Customer 035,customer74@example.com,Mumbai,Simran,Printer,Electronics,1.0,799.0,0.0,759.05,Completed
+ORD-0074,2025-08-29,Customer 012,customer61@example.com,Jaipur,Simran,usb hub,Accessories,5.0,1299.0,0.1,5520.75,Returned
+ORD-0075,2025-06-20,Customer 037,customer52@example.com,Bengaluru,Neha,Headphones,Accessories,2.0,1299.0,0.0,2208.3,Returned
+ORD-0076,2025-02-15,Customer 070,customer60@example.com,Chandigarh,Neha,Headphones,Accessories,5.0,12999.0,0.15,64995.0,Completed
+ORD-0077,2025-04-07,Customer 071,customer17@example.com,Ludhiana,Priya,Headphones,Accessories,8.0,62999.0,0.1,428393.2,Cancelled
+ORD-0078,2025-14-05,Customer 071,customer53@example.com,Delhi,Rahul,Mouse,Accessories,1.0,2499.0,0.0,2374.05,Completed
+ORD-0079,2025-02-28,Customer 066,customer35@example.com,Amritsar,Simran,USB Hub,Accessories,2.0,1299.0,0.15,2208.3,Cancelled
+ORD-0080,2025-08-30,Customer 009,customer36@example.com,Jaipur,Priya,Monitor,Electronics,8.0,1299.0,0.15,9352.8,PENDNG
+ORD-0081,2025-09-17,Customer 020,customer58@example.com,Pune,Karan,Printer,Electronics,1.0,5999.0,0.15,5399.1,Returned
+ORD-0082,2025-06-20,Customer 074,customer50@example.com,Mumbai,Simran,Webcam,Electronics,8.0,12999.0,0.05,88393.2,Pending
+ORD-0083,2025-01-23,Customer 064,customer5@example.com,Jaipur, Simran  ,Headphones,Accessories,8.0,45999.0,0.05,331192.8,Pending
+ORD-0084,2025-02-21,Customer 053,customer20@example.com,Ludhiana,Simran,USB Hub,Accessories,2.0,62999.0,0.0,107098.3,Pending
+ORD-0085,2025-05-16,Customer 041,customer63@example.com,Bengaluru,Simran,Headphones,Accessories,7.0,799.0,0.0,5593.0,Returned
+ORD-0086,2025-05-01,Customer 057,customer22@example.com,Jaipur,Aman,Printer,Electronics,4.0,799.0,10%,3196.0,Completed
+ORD-0087,2025-01-24,Customer 019,customer32@example.com,Bengaluru,Rahul,Headphones,Accessories,1.0,5999.0,0.15,5699.05,Returned
+ORD-0088,2025-03-29,Customer 030,unknown,Mumbai,Neha,Keyboard,Accessories,2.0,45999.0,0.1,78198.3,Pending
+ORD-0089,05-22-2025,Customer 045,customer39@example.com,Delhi,Aman,Laptop,Electronics,8.0,5999.0,0.15,43192.8,Returned
+ORD-0090,2025-08-22,Customer 049,customer74@example.com,Amritsar,Aman,Printer,Electronics,4.0,45999.0,0.1,165596.4,Pending
+ORD-0091,2025-06-01,Customer 064,customer37@example.com,Ludhiana,Karan,Laptop,Electronics,7.0,5999.0,0.05,37793.7,Completed
+ORD-0092,2025-04-23,,customer57@example.com,Chandigarh,Simran,Monitor,Electronics,5.0,1299.0,0.0,5845.5,Completed
+ORD-0093,2025-03-09,Customer 017,customer70@example.com,Jaipur,Priya,Mouse,Accessories,5.0,12999.0,0.1,58495.5,Pending
+ORD-0094,2025-03-26,Customer 010,customer19@example.com,Bengaluru,Aman,Printer,Electronics,8.0,5999.0,0.05,-2500,Returned
+ORD-0095,2025-10-13,Customer 059,customer48@example.com,Ludhiana,Rahul,Headphones,Accessories,2.0,45999.0,0.1,78198.3,Completed
+ORD-0096,2025-11-23,Customer 029,customer9@example.com,Amritsar,Aman,Headphones,Accessories,2.0,2499.0,0.15,4498.2,Cancelled
+ORD-0097,2025-07-29,Customer 015,customer13@example.com,Ludhiana,Rahul,Mouse,Accessories,3.0,499.0,0.05,"₹12,500",Returned
+ORD-0011,2025-11-02,Customer 044,customer15@example.com,Chandigarh,Simran,USB Hub,Accessories,5.0,499.0,0.1,2120.75,Cancelled
+ORD-0036,2025-01-15,Customer 056,customer45@example.com,Pune,Aman,Mouse,Accessories,5.0,1299.0,0.1,5520.75,Completed
+ORD-0063,2025-03-03,Customer 062,customer36@example.com,Delhi,Priya,Monitor,Electronics,6.0,799.0,0.1,4794.0,Pending
