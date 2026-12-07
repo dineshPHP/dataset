@@ -1,0 +1,15 @@
+﻿OrderID,CustomerID,CustomerName,Region,Product,Quantity,UnitPrice,SalesAmount,Profit,IsPriority,OrderDate,Status
+1,C001,Asha,East,Laptop,2.0,500,1000.0,100.0,True,2026-01-05,Paid
+2,C002,Ravi,West,Mouse,5.0,20,100.0,20.0,False,2026-01-07,Paid
+3,C001,Asha,East,Monitor,1.0,180,180.0,30.0,True,2026-01-09,Pending
+4,C003,Meena,North,Desk,1.0,500,500.0,50.0,False,2026-01-11,Paid
+5,C004,Kabir,West,Chair,2.0,150,300.0,45.0,True,2026-01-13,Paid
+6,C002,Ravi,West,Keyboard,3.0,45,135.0,25.0,False,2026-01-15,Cancelled
+7,,Guest,East,Mouse,1.0,20,20.0,5.0,True,2026-01-17,Paid
+8,C005,Isha,South,Laptop,1.0,500,500.0,80.0,,2026-01-19,Pending
+9,C006,Neha,North,,2.0,0,0.0,0.0,False,2026-01-21,Paid
+10,C003,Meena,North,Desk,,500,,,True,2026-01-23,Paid
+11,C007,,South,Chair,1.0,150,150.0,35.0,False,,Pending
+12,C008,Arjun,East,Monitor,2.0,180,360.0,60.0,True,2026-01-25,Paid
+13,C004,Kabir,West,Chair,1.0,150,150.0,35.0,False,2026-01-27,Paid
+14,C009,Zoya,South,Mouse,4.0,20,80.0,15.0,True,2026-01-29,Pending
