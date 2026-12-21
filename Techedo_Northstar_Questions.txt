@@ -1,0 +1,113 @@
+NORTHSTAR INTERACTIVE — SQL BUSINESS ANALYSIS QUESTIONS
+Prepared for: Techedo Technology
+Database: northstar_game_studio
+SQL version: MySQL 8.0+
+
+PURPOSE
+Use these 15 questions to analyze the Northstar Interactive game studio dataset.
+These are business-analysis questions, not simple syntax exercises. Write SQL queries,
+interpret the results, and explain what action the business could take.
+
+IMPORTANT BUSINESS RULES
+1. Count revenue only from purchases where purchase_status = 'Completed'.
+2. Keep purchase revenue separate from gameplay activity. Joining raw purchases and
+   gameplay_sessions together can multiply rows and inflate totals.
+3. A player can play a game without purchasing it.
+4. Use LEFT JOIN where records without matching purchases, reviews, or activity
+   should still remain in the result.
+5. Use MySQL 8.0+ syntax. CTEs and window functions may be used where useful.
+
+SECTION A — REVENUE & COMMERCIAL PERFORMANCE
+
+Q1. Game Revenue Ranking
+Calculate total completed-purchase revenue for every game. Show game name,
+number of completed purchases, total revenue, and average purchase value.
+Rank games from highest to lowest revenue. Which games are the top revenue drivers?
+
+Q2. Revenue by Platform
+Calculate completed-purchase revenue for each platform. Show platform name,
+number of completed purchases, and total revenue. Which platform contributes
+the highest revenue?
+
+Q3. Monthly Revenue Trend
+Calculate total completed-purchase revenue month by month. Show month,
+completed purchase count, and revenue. Identify the strongest revenue month
+and explain whether revenue is increasing or decreasing over time.
+
+Q4. Premium vs Free-to-Play Monetization
+Compare monetization performance between Premium and Free-to-Play games.
+Show game type, completed purchase count, total revenue, and average purchase
+value. Which business model generates more revenue in this dataset?
+
+Q5. Top-Spending Players
+Find the top 10 players by total completed-purchase spending. Show player ID,
+player name (or available player details), number of completed purchases,
+and total amount spent. Use only completed purchases.
+
+SECTION B — PLAYER ENGAGEMENT & GAME PERFORMANCE
+
+Q6. Most Engaging Games
+For each game, calculate total gameplay sessions, unique active players,
+and total playtime in minutes or hours (based on the session duration field).
+Rank games by total playtime. Which games have the strongest engagement?
+
+Q7. Engagement vs Revenue
+Create one result per game containing total completed-purchase revenue,
+unique purchasers, unique active players, and total gameplay time.
+Compare commercial performance with player engagement. Do not join raw
+purchases directly to raw gameplay_sessions before aggregating each table.
+
+Q8. Players Who Never Purchased
+Find players who have gameplay sessions but no completed purchase.
+Show their player ID, available player details, number of sessions, and
+total playtime. How could the studio use this information?
+
+Q9. Reviews & Player Sentiment
+For each game, calculate number of reviews and average review rating.
+Show games with the highest and lowest average ratings. Include games with
+zero reviews if the business question requires a complete game list.
+
+Q10. Platform Availability vs Performance
+Use games, game_platforms, and platforms to show how many platforms each game
+is available on. Compare platform reach with the game's revenue or engagement.
+Are games available on more platforms necessarily performing better?
+
+SECTION C — STUDIO OPERATIONS & PROJECT ANALYSIS
+
+Q11. Employee Workload
+For each employee, calculate the number of projects assigned. Show employee
+ID, employee name, role/department if available, and project count.
+Include employees who are not assigned to any project.
+
+Q12. Project Team Composition
+For each project, show project name, project status, number of assigned
+employees, and the departments or roles represented in its team (where
+available). Which projects have the largest teams?
+
+Q13. Project Status Overview
+Count projects by project status. Show status and project count.
+Identify how many projects are completed, in progress, or in other statuses
+as represented in the data.
+
+SECTION D — ADVANCED SQL / WINDOW FUNCTIONS
+
+Q14. Rank Games Within Each Game Type
+Calculate total completed-purchase revenue per game, then rank games within
+each game type (for example, Premium and Free-to-Play) using a window
+function. Show game type, game name, revenue, and rank.
+Use PARTITION BY to restart ranking for each game type.
+
+Q15. Player Spending Segments
+First calculate each player's total completed-purchase spending. Then classify
+players into spending groups such as High, Medium, and Low using sensible
+thresholds based on the dataset. Show player ID, total spend, and segment.
+Also calculate each segment's player count and total revenue contribution.
+Clearly state the thresholds you selected.
+
+
+
+NOTE
+Use the actual column names in the supplied MySQL database. If a display name,
+duration, date, rating, or status column has a slightly different name, inspect
+the schema and map the question to the correct available field. Do not invent
+columns or assume values that are not present in the dataset.
