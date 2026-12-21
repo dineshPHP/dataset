@@ -1,0 +1,114 @@
+ROYAL GEMS JEWELLERY SHOWROOM
+15 BUSINESS ANALYSIS QUESTIONS — MYSQL PROJECT
+Database: royal_gems_jewellery
+SQL requirement: MySQL 8.0+
+
+PROJECT SCENARIO
+Royal Gems is an Indian jewellery showroom selling gold, silver, diamond and
+platinum jewellery. The showroom purchases products from suppliers, maintains
+stock, sells jewellery to customers, receives payments and handles returns.
+
+These questions are designed around realistic showroom management and business
+analysis. For every question, write a SQL query, inspect the result and explain
+what the result means for the showroom.
+
+
+SECTION A — SHOWROOM SALES & REVENUE ANALYSIS
+
+Q1. Monthly Showroom Sales Performance
+Calculate month-wise completed sales for the available period. Show month,
+number of completed invoices, total sales value, and average invoice value.
+Which month performed best, and what trend can management observe?
+
+Q2. Best-Selling Jewellery Categories
+Calculate category-wise sales performance using completed sales only.
+Show category name, quantity sold, number of invoices containing the category,
+and sales value. Which jewellery category contributes the most to the showroom?
+
+Q3. Top 10 Revenue-Generating Products
+Find the top 10 products by completed-sale value. Show SKU, product name,
+metal type, purity, quantity sold, and total sales value.
+Which products are the major revenue contributors?
+
+Q4. Gold vs Silver vs Diamond vs Platinum
+Compare sales performance by metal type. Show metal type, quantity sold,
+number of completed invoices, and total sales value.
+Which metal type is strongest in terms of sales value and which sells the
+highest quantity?
+
+Q5. Sales by Payment Method
+Analyze completed-sale payments by Cash, UPI, Card and Bank Transfer.
+Show payment method, number of payment transactions, and total amount received.
+Which payment methods are most commonly used by customers?
+Avoid counting failed or refunded payments as successful collections.
+
+SECTION B — CUSTOMER & SALES STAFF ANALYSIS
+
+Q6. Top 10 Customers by Spending
+Find the top 10 customers based on completed sales value.
+Show customer name, city, number of completed invoices, and total spending.
+Which customers contribute the highest value to the showroom?
+
+Q7. Repeat vs One-Time Customers
+Classify customers who made at least one completed sale into:
+- One-time customers: exactly one completed invoice
+- Repeat customers: more than one completed invoice
+Show customer count and total completed sales value for each group.
+What does this tell management about customer retention?
+
+Q8. City-Wise Customer Sales
+Calculate completed sales by customer city. Show city, number of unique
+customers, completed invoice count, and total sales value.
+Which cities are contributing the most business?
+
+Q9. Employee-Wise Sales Performance
+Calculate completed sales performance for every employee.
+Show employee name, role, number of completed invoices, total sales value,
+and average invoice value. Rank employees by sales value.
+Who are the strongest sales performers?
+
+Q10. Customer Return Analysis
+Analyze customer returns. Show return reason, number of return records,
+total returned quantity, and total refund amount.
+Which return reasons occur most frequently, and what could the showroom
+investigate to reduce returns?
+
+SECTION C — INVENTORY & SUPPLIER ANALYSIS
+
+Q11. Current Stock and Reorder Alert
+List products where current_stock is less than or equal to reorder_level.
+Show SKU, product name, metal type, current stock, and reorder level.
+Which products need replenishment?
+
+Q12. Inventory Value by Metal Type
+Calculate the current inventory value by metal type using current_stock and
+product list_price. Show metal type, number of products, total units in stock,
+and estimated stock value. State that list_price is an indicative valuation
+and not necessarily the actual purchase cost.
+
+Q13. Supplier Purchase Performance
+For each supplier, calculate the number of received purchase invoices,
+total quantity received, and total purchase value.
+Which suppliers contribute the most to the showroom's procurement?
+
+SECTION D — ADVANCED BUSINESS ANALYSIS
+
+Q14. Rank Products Within Each Category
+First calculate completed-sale value for each product. Then rank products
+within their own category using a window function.
+Show category, product name, sales value, and rank within category.
+Use PARTITION BY category_id or category name.
+
+Q15. Sales Target / Performance Segmentation by Employee
+Calculate each employee's total completed sales value and classify employees
+into performance groups such as High, Medium and Low.
+Choose and clearly explain sensible thresholds based on the dataset.
+Show employee name, completed invoice count, total sales value, and segment.
+Then summarize employee count and sales value contribution for each segment.
+
+
+DATA NOTES
+- The dataset is synthetic and intended for SQL learning and portfolio analysis.
+- Product prices and metal reference values are illustrative, not live market rates.
+- Tax values are sample values, not a tax-compliance calculation.
+- Use the exact database schema and field names. Do not invent columns.
